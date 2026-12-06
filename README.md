@@ -32,7 +32,7 @@ Close the game first, since it locks the DLL.
 
 ## Notes
 - The game is in alpha; updates may need a rebuild. Back up your save before the first Apply.
-- See [CHANGELOG.md](CHANGELOG.md) for updates.
+- See [CHANGELOG.md](CHANGELOG.md) for updates and [DEVELOPERS.md](DEVELOPERS.md) if you make mods and want your items to sort correctly.
 - No affiliation with Melvor Idle or its developers. This repository ships no game files.
 
 ## Thanks
